@@ -8,7 +8,7 @@ Rx pin is 11 (Board), i.e. 17 (BCM).
 ```  
 
 <b> Note </b>:  
-Run ```sudo pigpiod``` after reboot.  
+Run ```sudo pigpiod``` or ```sudo systemctl start pigpiod``` after reboot.  
 To stop it use ```sudo systemctl stop pigpiod```.  
 Run ```sudo systemctl enable pigpiod``` to enable it to auto-start.  
 Run ```sudo systemctl disable pigpiod``` to disable it at start-up.
