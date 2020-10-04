@@ -1,0 +1,1 @@
+[License: MIT](https://github.com/etfovac/rpi_ir/blob/master/LICENSE)
