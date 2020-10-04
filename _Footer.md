@@ -1,1 +1,1 @@
-rpi_ir is maintained by etfovac.
+[rpi_ir](https://github.com/etfovac/rpi_ir) is maintained by [etfovac](https://github.com/etfovac).
