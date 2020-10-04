@@ -1,5 +1,8 @@
 ### Examples: IR Rec 
 
+See files in [examples folder](https://github.com/etfovac/rpi_ir/tree/master/examples)
+
+
 Example output:  
 ```
 IR Rx @ 17: Setup Started
