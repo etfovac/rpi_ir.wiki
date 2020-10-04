@@ -1,4 +1,4 @@
-### Examples: IR Capture 
+### Examples: IR Rec 
 
 Example output:  
 ```
