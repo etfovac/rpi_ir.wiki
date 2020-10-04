@@ -1,1 +1,0 @@
-[README file](https://github.com/etfovac/rpi_ir/edit/master/README.md)
