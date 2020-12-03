@@ -2,8 +2,8 @@
 - [x] Monitor GPIO pin (no blocking)
 - [x] Capture edges (GPIO callbacks)
 - [x] Decode frame (bin, hex)
-- [ ] Data field recovery (redundancy, 8 + 8)
-- [ ] Address field recovery (redundancy, 8 + 8)
+- [x] Address and Data fields validity (8 + 8, see: ```validity_check``` in ```infrared.py```)
+- [ ] Address and Data fields recovery (redundancy, 8 + 8)
 - [x] Log to config file and map hex codes to buttons
 - [ ] GUI (link code to button and save in config file, confirm/test by button highlighting)
 - [ ] Handle repeat codes, button debouncing, etc.
