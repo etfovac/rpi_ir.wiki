@@ -14,6 +14,9 @@ It will be used in [Raspberry Pi GPIO & LCD 16x2](https://github.com/etfovac/rpi
 > Infrared remote, Infrared sensor, Infrared remote control protocol  
 > Python callback
 
+### HW Layout and connections  
+<img src="https://github.com/etfovac/rpi_lcd/blob/master/graphics/RPi%20IR.png" alt="RPi IR LCD Layout">
+
 ### Table of Contents (Wiki)
 [Wiki Home](https://github.com/etfovac/rpi_ir/wiki)  
 [Overview](https://github.com/etfovac/rpi_ir/wiki/Overview)  
