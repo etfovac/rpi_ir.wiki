@@ -12,3 +12,6 @@ IR frame format info:
 <a href="http://read.pudn.com/downloads157/sourcecode/embed/701593/docs/IR%20Formats%202.PDF">IR Formats 2nd part (PDF)</a>  
 <a href="https://www.sbprojects.net/knowledge/ir/nec.php">SB-Projects - IR - NEC Protocol</a>  
 <a href="https://www.youtube.com/watch?v=BUvFGTxZBG8">EEVblog #506 - IR Remote Control Arduino Protocol Tutorial</a>  
+
+LIRC info:
+<a href="https://github.com/IRNAS/ir_rpi_link">IRNAS Infrared Raspberry Pi link</a>  
