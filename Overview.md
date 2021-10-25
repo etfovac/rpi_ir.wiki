@@ -1,5 +1,5 @@
 ### Overview  
-- [x] Monitor GPIO pin (no blocking)
+- [x] Monitor GPIO pin (non blocking)
 - [x] Capture edges (GPIO callbacks)
 - [x] Decode frame (bin, hex)
 - [x] Address and Data fields validity (8 + 8, see: ```validity_check``` in ```infrared.py```)
